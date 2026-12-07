@@ -1,0 +1,89 @@
+.CONTENEDOR{
+   border-style: dotted;
+    background-color: rgb(85, 204, 145);
+    width: 1020px;
+    height: 1650px;
+    text-align: center;
+    margin: 0 auto;
+}
+.TITULO{
+   background-color: rgb(231, 231, 233);
+   width: 1020px;
+   height:200px;
+   margin:0 auto 400px;
+   border-style: dotted;  
+}
+.MENU{
+   background-color: rgb(43, 198, 226);
+   width: 1000px;
+   height: 50px;
+   margin: 20px auto 20px;
+   border-style: dotted;
+}
+.lista{
+   list-style: none;
+   margin: 0;
+   padding: 0;
+   justify-content: center;
+   display: flex;
+}
+.lista li{
+   margin: 0;
+
+}
+.lista li a{
+   display: block;
+   padding: 10px 50px;
+   color: rgb(26, 34, 34);
+   text-decoration: none;
+}
+.lista li a:hover{
+   background-color: rgb(0, 0, 0);
+   color: chocolate;
+}
+.lista li a:active{
+   background-color: blueviolet;
+   color: white;
+}
+.Bienvenida{
+   background-color: rgb(53, 63, 209);
+   width: 380px;
+   height: 450px;
+   float: left;
+   margin-left: 12px;
+   border-style: dotted;
+}
+.informacion{
+   background-color: rgb(11, 189, 243);
+   width: 540px;
+   float: right;
+   margin-right: 12px;
+   border-style: dotted;
+   margin: auto auto 100px;
+}
+.pie{
+   background-color: rgb(55, 157, 224);
+   width: 1000px;
+   height: 75px;
+   clear: both;
+   margin: 1150px auto 20px;
+   border-style:dotted ;
+}
+img{
+   height:200px ;
+   width: 1015px;
+}
+.susti{
+   width: 380px;
+   height: 450px;
+   object-fit:fill;
+}
+video{
+   object-fit: fill;
+   width: 400px;
+   height: 150px;
+}
+.BANER{
+   height:100px;
+   width:1000px;
+}
